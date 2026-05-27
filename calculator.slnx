@@ -1,7 +1,43 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="calculator.vcxproj" Id="b8e392b2-9cb9-4db1-88b4-0efb0239c48e" />
-</Solution>
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+
+int main() {
+    char op;
+    float number1;
+    float number2;
+    float results;
+
+    cout << " ************************************ CALCULATOR ****************************" << endl;
+    cout << " please choose a calculation (+ - * /): ";
+    cin >> op;
+
+    cout << "enter number 1: ";
+    cin >> number1;
+
+    cout << "enter number 2: ";
+    cin >> number2;
+
+    switch (op) {
+    case '+':
+        results = number1 + number2;
+        cout << "result:" << results << endl;
+        break;
+    case '-':
+        results = number1 - number2;
+        cout << "result:" << results << endl;
+        break;
+    case '*':
+        results = number1 * number2;
+        cout << "result:" << results << endl;
+        break;
+    case '/':
+        results = number1 / number2;
+        cout << "result:" << results << endl;
+        break;
+    default:
+        cout << " have no results!" << endl;
+        break;
+    }
+}
